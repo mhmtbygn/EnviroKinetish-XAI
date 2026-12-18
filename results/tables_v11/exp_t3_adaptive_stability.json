@@ -1,0 +1,1 @@
+{"full_size": 21, "full_coverage": 0.9539696623915586, "boot_size_median": 20.0, "boot_size_IQR": "19-21", "jaccard_median": 0.8636363636363636, "jaccard_IQR": "0.82-0.91", "oob_coverage_median": 0.9212248682473512, "oob_coverage_p05": 0.85296850345301}

@@ -1,0 +1,10 @@
+footprint,membership,alpha,sampling_definite_claims,not_confirmed_by_exact,shown_wrong_by_exact,left_unresolved,share_shown_wrong
+narrow,umf,0.0,140,129,1,128,0.007142857142857143
+narrow,umf,0.5,149,106,0,106,0.0
+narrow,lmf,0.75,165,6,0,6,0.0
+wide,umf,0.0,119,116,11,105,0.09243697478991597
+wide,umf,0.5,142,131,4,127,0.028169014084507043
+wide,lmf,0.75,165,23,0,23,0.0
+very wide,umf,0.0,84,81,6,75,0.07142857142857142
+very wide,umf,0.5,131,123,6,117,0.04580152671755725
+very wide,lmf,0.75,164,37,0,37,0.0

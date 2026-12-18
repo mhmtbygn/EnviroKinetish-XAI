@@ -1,0 +1,4 @@
+dataset,doi,type,licence,status,files_used,variables,n_records,notes
+EPA tracer BTC (Field 2020),10.23719/1518497,real field observations (in situ fluorometer),EPA ScienceHub licence,used,DATA.DAT; Back.dat,"unix time, fluorescence signal (units not stated)","4118 rows (2 flagged removed); background 2694 rows","Hagerstown MD Superfund tracer tests per catalog page; data start 79.0 d after injection; 30-min interval"
+DaRUS-3249 (Praditia et al. 2022),10.18419/darus-3249,numerical simulation,DaRUS terms of use,used,"sample_c.npy, t_series.npy, x_series.npy for linear/freundlich/langmuir; train/ext/test","dissolved concentration c(t,x) on 26 cells","train 501x26; ext and test 2001x26 per isotherm","test split boundary concentration 0.700 (inferred from linear-response ratio)"
+PANGAEA column experiments (Ortmeyer et al. 2026),10.1594/PANGAEA.982647,laboratory experiments,CC BY 4.0,not accessible,-,-,-,"host not reachable from computing environment"

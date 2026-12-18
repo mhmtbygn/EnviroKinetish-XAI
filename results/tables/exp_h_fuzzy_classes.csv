@@ -1,0 +1,19 @@
+footprint,alpha,mf,certified,inner_sign_ambiguous_edges,uncertain,guaranteed paradoxical,guaranteed safe,guaranteed harmful,median_outer_over_inner_width
+"wide (rates 30/15 %, removal 40/20 %)",0.0,umf,False,22,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.0,lmf,False,15,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.25,umf,False,18,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.25,lmf,False,15,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.5,umf,False,15,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.5,lmf,False,11,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.75,umf,False,11,,,,,
+"wide (rates 30/15 %, removal 40/20 %)",0.75,lmf,True,7,22.0,13.0,1.0,1.0,25.156361639885215
+"wide (rates 30/15 %, removal 40/20 %)",1.0,umf,True,0,4.0,24.0,4.0,5.0,0.0
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.0,umf,False,15,,,,,
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.0,lmf,False,11,,,,,
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.25,umf,False,13,,,,,
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.25,lmf,True,10,37.0,,,,33.66018821377722
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.5,umf,False,11,,,,,
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.5,lmf,True,7,26.0,9.0,1.0,1.0,25.480809808191616
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.75,umf,True,7,30.0,5.0,1.0,1.0,32.85122781418401
+"narrow (rates 10/5 %, removal 15/7.5 %)",0.75,lmf,True,7,8.0,21.0,4.0,4.0,24.71917693991017
+"narrow (rates 10/5 %, removal 15/7.5 %)",1.0,umf,True,0,4.0,24.0,4.0,5.0,0.0

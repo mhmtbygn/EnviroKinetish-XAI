@@ -1,0 +1,41 @@
+intervention,metric,dJ,completeness,top_changes
+I1 Dredging (SED removal),Total persistence,-214.26387782730444,1.9124001750932167e-16,H[1 SCC|1 cyclic|max >10]:-65.6; K011(M16):-36.7; K015:-27
+I1 Dredging (SED removal),Surface-water exposure,-2.5340840504621696,1.1553427087297315e-16,H[2 SCC|2 cyclic|max >10]:-1.19; H[1 SCC|1 cyclic|max >10]:-0.405; K008(M13):-0.26
+I1 Dredging (SED removal),Biota exposure,-1.7444780160950466,1.5573300394728898e-16,H[1 SCC|1 cyclic|max >10]:-0.659; H[2 SCC|2 cyclic|max >10]:-0.305; K011(M16):-0.276
+I1 Dredging (SED removal),Toxicity-weighted burden,-285.66041185978617,9.720330418958393e-17,H[1 SCC|1 cyclic|max >10]:-65.6; H[2 SCC|2 cyclic|max >10]:-59.3; K011(M16):-47.8
+I1 Dredging (SED removal),Groundwater exposure,-1.2133936495604818,7.004914091195284e-16,H[1 SCC|1 cyclic|max >10]:-1.07; H[2 SCC|1 cyclic|max >10]:-0.146; K022:+0
+I2 Flocculation (SPM->SED x3),Total persistence,153.08349550912817,3.187333625155361e-16,K011(M16):+63.2; H[1 SCC|1 cyclic|max >10]:+29.3; K017(M29):+15.3
+I2 Flocculation (SPM->SED x3),Surface-water exposure,-0.5869061942294227,2.8883567718243287e-17,K002(M02):-1.19; H[2 SCC|2 cyclic|max >10]:+0.938; K007(M10):-0.364
+I2 Flocculation (SPM->SED x3),Biota exposure,1.0253764927986078,3.1146600789457796e-16,K011(M16):+0.475; H[1 SCC|1 cyclic|max >10]:+0.387; H[2 SCC|2 cyclic|max >10]:+0.223
+I2 Flocculation (SPM->SED x3),Toxicity-weighted burden,209.15541996260663,1.9440660837916786e-16,K011(M16):+82.2; H[2 SCC|2 cyclic|max >10]:+45.7; H[1 SCC|1 cyclic|max >10]:+29.3
+I2 Flocculation (SPM->SED x3),Groundwater exposure,-1.0955472568453413,1.4009828182390568e-15,H[1 SCC|1 cyclic|max >10]:-0.964; H[2 SCC|1 cyclic|max >10]:-0.131; K022:+0
+I3 Aeration (SW->AIR x5),Total persistence,83.13882118625997,1.0199467600497155e-15,H[1 SCC|1 cyclic|max >10]:+165; K015:-23.8; K011(M16):-11.7
+I3 Aeration (SW->AIR x5),Surface-water exposure,-3.472082946375215,0.0,K002(M02):-0.974; H[2 SCC|2 cyclic|max >10]:-0.651; monad:-0.625
+I3 Aeration (SW->AIR x5),Biota exposure,-1.2251079440841357,0.0,K015:-0.21; H[2 SCC|2 cyclic|max >10]:-0.179; K004(M07):-0.155
+I3 Aeration (SW->AIR x5),Toxicity-weighted burden,51.704788663551085,1.0449355200380272e-15,H[1 SCC|1 cyclic|max >10]:+165; K015:-32.4; H[2 SCC|2 cyclic|max >10]:-28.7
+I3 Aeration (SW->AIR x5),Groundwater exposure,17.916600039306857,6.0709255457025795e-15,H[1 SCC|1 cyclic|max >10]:+15.8; H[2 SCC|1 cyclic|max >10]:+2.15; K022:+0
+I4 Biostimulation (SW->SW_D x4),Total persistence,-48.17813119856328,0.0,H[1 SCC|1 cyclic|max >10]:-28.4; K015:-6.14; K011(M16):-4.28
+I4 Biostimulation (SW->SW_D x4),Surface-water exposure,0.9311765988122058,3.273471008067572e-16,K001(M01):+0.653; K004(M07):+0.468; K002(M02):-0.336
+I4 Biostimulation (SW->SW_D x4),Biota exposure,0.044009396682379354,2.6442166295216774e-16,H[1 SCC|1 cyclic|max >10]:-0.192; K003(M05):+0.162; H[2 SCC|2 cyclic|max >10]:+0.159
+I4 Biostimulation (SW->SW_D x4),Toxicity-weighted burden,-18.274894673780977,6.682727163033895e-17,H[1 SCC|1 cyclic|max >10]:-28.4; K003(M05):+11.7; K011(M16):-5.54
+I4 Biostimulation (SW->SW_D x4),Groundwater exposure,-1.029854049699888,5.837428409329403e-16,H[1 SCC|1 cyclic|max >10]:-0.906; H[2 SCC|1 cyclic|max >10]:-0.124; K022:+0
+I5 Pump-and-treat (GW removal),Total persistence,-62.87150037157727,2.549866900124289e-16,H[1 SCC|1 cyclic|max >10]:-61.7; H[2 SCC|1 cyclic|max >10]:-0.721; H[2 SCC|2 cyclic|max >10]:-0.351
+I5 Pump-and-treat (GW removal),Surface-water exposure,-0.1464962059169821,8.424373917820958e-17,H[1 SCC|1 cyclic|max >10]:-0.0907; H[2 SCC|2 cyclic|max >10]:-0.0292; H[3 SCC|2 cyclic|max >10]:-0.0265
+I5 Pump-and-treat (GW removal),Biota exposure,-0.0511733736321327,1.5086634757393618e-16,H[1 SCC|1 cyclic|max >10]:-0.0372; H[2 SCC|2 cyclic|max >10]:-0.0073; H[3 SCC|2 cyclic|max >10]:-0.00664
+I5 Pump-and-treat (GW removal),Toxicity-weighted burden,-67.67822955258475,3.1591073861614776e-16,H[1 SCC|1 cyclic|max >10]:-61.7; H[2 SCC|1 cyclic|max >10]:-3.6; H[2 SCC|2 cyclic|max >10]:-1.76
+I5 Pump-and-treat (GW removal),Groundwater exposure,-6.00712354107316,2.334971363731761e-16,H[1 SCC|1 cyclic|max >10]:-5.29; H[2 SCC|1 cyclic|max >10]:-0.721; K022:+0
+I6 WWTP upgrade (removal x2),Total persistence,-19.123809366770047,4.621633756475274e-16,H[1 SCC|1 cyclic|max >10]:-15.6; H[2 SCC|2 cyclic|max >10]:-1.4; K022:-0.681
+I6 WWTP upgrade (removal x2),Surface-water exposure,-0.49240061717893013,3.3216102875979777e-16,K007(M10):-0.122; H[1 SCC|1 cyclic|max >10]:-0.114; H[2 SCC|2 cyclic|max >10]:-0.105
+I6 WWTP upgrade (removal x2),Biota exposure,-0.1826496145365093,2.206217555919927e-16,H[1 SCC|1 cyclic|max >10]:-0.121; H[2 SCC|2 cyclic|max >10]:-0.0288; K019:-0.0195
+I6 WWTP upgrade (removal x2),Toxicity-weighted burden,-25.056469183810236,2.612338800095068e-16,H[1 SCC|1 cyclic|max >10]:-15.6; H[2 SCC|2 cyclic|max >10]:-7.01; K022:-0.681
+I6 WWTP upgrade (removal x2),Groundwater exposure,-0.3248527850165974,3.210585625131172e-16,H[1 SCC|1 cyclic|max >10]:-0.286; H[2 SCC|1 cyclic|max >10]:-0.039; K022:+0
+I7 Capping (SED->SW x0.2),Total persistence,105.78926890773141,5.418467162764114e-16,K011(M16):+30.5; K015:+22.4; K017(M29):+20.8
+I7 Capping (SED->SW x0.2),Surface-water exposure,-0.3954974164312226,1.8774319016858136e-16,H[2 SCC|2 cyclic|max >10]:+0.578; K008(M13):-0.389; K040:-0.181
+I7 Capping (SED->SW x0.2),Biota exposure,0.6909686041116041,1.5573300394728898e-16,H[1 SCC|1 cyclic|max >10]:+0.297; K011(M16):+0.229; K015:+0.164
+I7 Capping (SED->SW x0.2),Toxicity-weighted burden,143.57435530436385,3.4021156466354375e-16,K011(M16):+39.6; H[2 SCC|2 cyclic|max >10]:+33.1; K015:+28.9
+I7 Capping (SED->SW x0.2),Groundwater exposure,-0.7382544500651127,5.837428409329403e-16,H[1 SCC|1 cyclic|max >10]:-0.65; H[2 SCC|1 cyclic|max >10]:-0.0886; K022:+0
+I8 Riparian buffer (TS->SW x0.3),Total persistence,7.623645798605082,5.577833844021882e-17,H[1 SCC|1 cyclic|max >10]:+7.4; H[2 SCC|2 cyclic|max >10]:-0.146; K011(M16):+0.122
+I8 Riparian buffer (TS->SW x0.3),Surface-water exposure,-0.04640875292331614,1.2696734976144445e-16,H[1 SCC|1 cyclic|max >10]:-0.0191; K026:-0.0123; H[2 SCC|2 cyclic|max >10]:-0.0118
+I8 Riparian buffer (TS->SW x0.3),Biota exposure,-0.014466839318674651,1.3139972208052506e-16,H[1 SCC|1 cyclic|max >10]:-0.0114; H[2 SCC|2 cyclic|max >10]:-0.00305; H[3 SCC|2 cyclic|max >10]:+0.000943
+I8 Riparian buffer (TS->SW x0.3),Toxicity-weighted burden,7.519402524902262,9.112809767773493e-17,H[1 SCC|1 cyclic|max >10]:+7.4; H[2 SCC|2 cyclic|max >10]:-0.732; H[2 SCC|1 cyclic|max >10]:+0.512
+I8 Riparian buffer (TS->SW x0.3),Groundwater exposure,0.8533463972972353,4.815878437696758e-16,H[1 SCC|1 cyclic|max >10]:+0.751; H[2 SCC|1 cyclic|max >10]:+0.102; K022:+0

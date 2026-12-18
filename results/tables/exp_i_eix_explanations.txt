@@ -1,0 +1,170 @@
+== I1 Dredging (SED removal)
+The intervention reduces Total persistence by 214 (-48.1%).
+  Removal change in SED contributes -214.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -130.
+  Pathway class M16 (Long Chain) changes by -36.7.
+The intervention reduces Surface-water exposure by 2.53 (-22.0%).
+  Removal change in SED contributes -2.53.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -2.1.
+  Pathway class M13 (120C) changes by -0.26.
+The intervention reduces Biota exposure by 1.74 (-40.8%).
+  Removal change in SED contributes -1.74.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -1.4.
+  Pathway class M16 (Long Chain) changes by -0.276.
+The intervention reduces Toxicity-weighted burden by 286 (-48.8%).
+  Removal change in SED contributes -286.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -189.
+  Pathway class M16 (Long Chain) changes by -47.8.
+The intervention reduces Groundwater exposure by 1.21 (-15.9%).
+  Removal change in SED contributes -1.21.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -1.21.
+
+== I2 Flocculation (SPM->SED x3)
+The intervention increases Total persistence by 153 (+34.3%).
+  Transfer SPM -> SED contributes +153: it moves mass to a compartment with higher total persistence potential (P = 848 vs 587).
+  Pathway class M16 (Long Chain) changes by +63.2.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +50.1.
+The intervention reduces Surface-water exposure by 0.587 (-5.1%).
+  Transfer SPM -> SED contributes -0.587: it moves mass to a compartment with lower surface-water exposure potential (P = 10 vs 11).
+  Pathway class M02 (Reciprocal transfer) changes by -1.19.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +0.93.
+The intervention increases Biota exposure by 1.03 (+24.0%).
+  Transfer SPM -> SED contributes +1.03: it moves mass to a compartment with higher biota exposure potential (P = 6.9 vs 5.15).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +0.577.
+  Pathway class M16 (Long Chain) changes by +0.475.
+The intervention increases Toxicity-weighted burden by 209 (+35.8%).
+  Transfer SPM -> SED contributes +209: it moves mass to a compartment with higher toxicity-weighted burden potential (P = 1.13e+03 vs 773).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +83.4.
+  Pathway class M16 (Long Chain) changes by +82.2.
+The intervention reduces Groundwater exposure by 1.1 (-14.4%).
+  Transfer SPM -> SED contributes -1.1: it moves mass to a compartment with lower groundwater exposure potential (P = 4.8 vs 6.67).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -1.1.
+Risk migration: at least one risk metric falls while another rises.
+
+== I3 Aeration (SW->AIR x5)
+The intervention increases Total persistence by 83.1 (+18.6%).
+  Transfer SW -> AIR contributes +83.1: it moves mass to a compartment with higher total persistence potential (P = 619 vs 446).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +120.
+  Pathway class M16 (Long Chain) changes by -11.7.
+The intervention reduces Surface-water exposure by 3.47 (-30.1%).
+  Transfer SW -> AIR contributes -3.47: it moves mass to a compartment with lower surface-water exposure potential (P = 4.31 vs 11.5).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -1.09.
+  Pathway class M02 (Reciprocal transfer) changes by -0.974.
+The intervention reduces Biota exposure by 1.23 (-28.6%).
+  Transfer SW -> AIR contributes -1.23: it moves mass to a compartment with lower biota exposure potential (P = 1.73 vs 4.28).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.77.
+  Pathway class M07 (111U) changes by -0.155.
+The intervention increases Toxicity-weighted burden by 51.7 (+8.8%).
+  Transfer SW -> AIR contributes +51.7: it moves mass to a compartment with higher toxicity-weighted burden potential (P = 692 vs 585).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +96.4.
+  Pathway class M16 (Long Chain) changes by -16.5.
+The intervention increases Groundwater exposure by 17.9 (+235.5%).
+  Transfer SW -> AIR contributes +17.9: it moves mass to a compartment with higher groundwater exposure potential (P = 44.9 vs 7.61).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +17.9.
+Risk migration: at least one risk metric falls while another rises.
+
+== I4 Biostimulation (SW->SW_D x4)
+The intervention reduces Total persistence by 48.2 (-10.8%).
+  Transfer SW -> SW_D contributes -48.2: it moves mass to a compartment with lower total persistence potential (P = 90 vs 446).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -40.1.
+  Pathway class M16 (Long Chain) changes by -4.28.
+The intervention increases Surface-water exposure by 0.931 (+8.1%).
+  Transfer SW -> SW_D contributes +0.931: it moves mass to a compartment with higher surface-water exposure potential (P = 18.4 vs 11.5).
+  Pathway class M01 (Direct transfer) changes by +0.653.
+  Pathway class M07 (111U) changes by +0.468.
+The intervention increases Biota exposure by 0.044 (+1.0%).
+  Transfer SW -> SW_D contributes +0.044: it moves mass to a compartment with higher biota exposure potential (P = 4.6 vs 4.28).
+  Pathway class M05 (021C) changes by +0.162.
+  Pathway class M07 (111U) changes by -0.0537.
+The intervention reduces Toxicity-weighted burden by 18.3 (-3.1%).
+  Transfer SW -> SW_D contributes -18.3: it moves mass to a compartment with lower toxicity-weighted burden potential (P = 450 vs 585).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -30.3.
+  Pathway class M05 (021C) changes by +11.7.
+The intervention reduces Groundwater exposure by 1.03 (-13.5%).
+  Transfer SW -> SW_D contributes -1.03: it moves mass to a compartment with lower groundwater exposure potential (P = 0 vs 7.61).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -1.03.
+Purification paradox: total persistence falls by 48.2 while the cumulative burden rises in SW_D, SED_D, AQB_D.
+Risk migration: at least one risk metric falls while another rises.
+
+== I5 Pump-and-treat (GW removal)
+The intervention reduces Total persistence by 62.9 (-14.1%).
+  Removal change in GW contributes -62.9.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -62.9.
+The intervention reduces Surface-water exposure by 0.146 (-1.3%).
+  Removal change in GW contributes -0.146.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.146.
+The intervention reduces Biota exposure by 0.0512 (-1.2%).
+  Removal change in GW contributes -0.0512.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.0512.
+The intervention reduces Toxicity-weighted burden by 67.7 (-11.6%).
+  Removal change in GW contributes -67.7.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -67.7.
+The intervention reduces Groundwater exposure by 6.01 (-79.0%).
+  Removal change in GW contributes -6.01.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -6.01.
+
+== I6 WWTP upgrade (removal x2)
+The intervention reduces Total persistence by 19.1 (-4.3%).
+  Removal change in WWTP contributes -19.1.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -18.6.
+  Pathway class M10 (201) changes by -0.286.
+The intervention reduces Surface-water exposure by 0.492 (-4.3%).
+  Removal change in WWTP contributes -0.492.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.288.
+  Pathway class M10 (201) changes by -0.122.
+The intervention reduces Biota exposure by 0.183 (-4.3%).
+  Removal change in WWTP contributes -0.183.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.171.
+  Pathway class M07 (111U) changes by -0.00898.
+The intervention reduces Toxicity-weighted burden by 25.1 (-4.3%).
+  Removal change in WWTP contributes -25.1.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -24.5.
+  Pathway class M10 (201) changes by -0.286.
+The intervention reduces Groundwater exposure by 0.325 (-4.3%).
+  Removal change in WWTP contributes -0.325.
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.325.
+
+== I7 Capping (SED->SW x0.2)
+The intervention increases Total persistence by 106 (+23.7%).
+  Transfer SED -> SW contributes +106: it moves mass to a compartment with lower total persistence potential (P = 446 vs 848).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +35.3.
+  Pathway class M16 (Long Chain) changes by +30.5.
+The intervention reduces Surface-water exposure by 0.395 (-3.4%).
+  Transfer SED -> SW contributes -0.395: it moves mass to a compartment with higher surface-water exposure potential (P = 11.5 vs 10).
+  Pathway class M13 (120C) changes by -0.389.
+  Pathway class M09 (030C) changes by -0.18.
+The intervention increases Biota exposure by 0.691 (+16.2%).
+  Transfer SED -> SW contributes +0.691: it moves mass to a compartment with lower biota exposure potential (P = 4.28 vs 6.9).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +0.504.
+  Pathway class M16 (Long Chain) changes by +0.229.
+The intervention increases Toxicity-weighted burden by 144 (+24.6%).
+  Transfer SED -> SW contributes +144: it moves mass to a compartment with lower toxicity-weighted burden potential (P = 585 vs 1.13e+03).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +65.2.
+  Pathway class M16 (Long Chain) changes by +39.6.
+The intervention reduces Groundwater exposure by 0.738 (-9.7%).
+  Transfer SED -> SW contributes -0.738: it moves mass to a compartment with higher groundwater exposure potential (P = 7.61 vs 4.8).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.738.
+Risk migration: at least one risk metric falls while another rises.
+
+== I8 Riparian buffer (TS->SW x0.3)
+The intervention increases Total persistence by 7.62 (+1.7%).
+  Transfer TS -> SW contributes +7.62: it moves mass to a compartment with lower total persistence potential (P = 446 vs 1.49e+03).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +7.41.
+  Pathway class M16 (Long Chain) changes by +0.122.
+The intervention reduces Surface-water exposure by 0.0464 (-0.4%).
+  Transfer TS -> SW contributes -0.0464: it moves mass to a compartment with higher surface-water exposure potential (P = 11.5 vs 5.19).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.0409.
+  Pathway class M09 (030C) changes by -0.0054.
+The intervention reduces Biota exposure by 0.0145 (-0.3%).
+  Transfer TS -> SW contributes -0.0145: it moves mass to a compartment with higher biota exposure potential (P = 4.28 vs 2.3).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by -0.0136.
+  Pathway class M24 (Cycle Release) changes by -0.000885.
+The intervention increases Toxicity-weighted burden by 7.52 (+1.3%).
+  Transfer TS -> SW contributes +7.52: it moves mass to a compartment with lower toxicity-weighted burden potential (P = 585 vs 1.61e+03).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +7.31.
+  Pathway class M16 (Long Chain) changes by +0.122.
+The intervention increases Groundwater exposure by 0.853 (+11.2%).
+  Transfer TS -> SW contributes +0.853: it moves mass to a compartment with lower groundwater exposure potential (P = 7.61 vs 124).
+  Pathways outside the dictionary (five or more compartments, or other tetrads) change by +0.853.
+Risk migration: at least one risk metric falls while another rises.
+

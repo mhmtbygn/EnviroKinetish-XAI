@@ -1,0 +1,13 @@
+,0
+dictionary_size,32
+duplicates,0
+triad_labels_match,True
+n_classes_2,2
+n_classes_3,13
+n_classes_4,199
+dict_realizable,20
+dict_unrealizable,"M03,M04,M08,M11,M12,M17,M18,M20,M21,M26,M30,M31"
+lib4_realizable,109
+lib3_realizable,8
+criterion_agrees,True
+lib4_realizable_outside_dict,99

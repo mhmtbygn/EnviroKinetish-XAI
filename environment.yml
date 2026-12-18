@@ -1,0 +1,13 @@
+name: envirokinetish
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.5
+  - scipy=1.18
+  - pandas=3.0
+  - networkx=3.7
+  - sympy=1.14
+  - scikit-learn=1.9
+  - matplotlib=3.11
+  - pytest

@@ -1,0 +1,22 @@
+size 21 coverage 0.9540
+H[1 SCC|1 cyclic|max >10]
+H[2 SCC|2 cyclic|max >10]
+K011
+K015
+H[2 SCC|1 cyclic|max >10]
+K002
+K004
+K003
+K023
+K008
+K013
+K017
+K026
+K007
+H[3 SCC|2 cyclic|max >10]
+K030
+K040
+K006
+K001
+K045
+K033

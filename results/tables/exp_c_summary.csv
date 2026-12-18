@@ -1,0 +1,26 @@
+,0
+graphs,2000
+seconds,334.3922049999237
+max_rel_err_ode,1.840116776416061e-10
+max_rel_err_finite_horizon,1.8410523167322583e-10
+max_rel_err_grad,0.00024413392968296172
+median_rel_err_grad,7.103049229052338e-09
+max_rel_err_sm,1.6520266666438797e-09
+max_den_vs_det,9.1425772122506e-10
+unstable_after_delete,53
+den_nonpos_iff_unstable,False
+max_rel_err_woodbury,1.0660027328454897e-09
+max_removal_sensitivity,-0.0017829812783643542
+max_pure_removal_violation,1.964019855908926e-18
+max_decomp_rel_residual,4.747024167238447e-13
+min_decomp_part,0.0
+tail_bound_valid,True
+median_bound_over_exact,5.546668200295922
+memory_laplace_max_rel_err,2.4278513633381024e-12
+memory_kernel_min,0.0
+sympy:E == b/Delta,True
+sympy:T == (a+d1+b)/Delta,True
+sympy:dE/db,True
+sympy:dT/db,True
+dT_db_general_initial,-(d1 - d2)*(a*x0 + a*y0 + d1*y0)/(a*d2 + b*d1 + d1*d2)**2
+dJ_db_unequal_volumes,-(V1*d1 - V2*d2)*(a*x0 + a*y0 + d1*y0)/(V1*V2*(a*d2 + b*d1 + d1*d2)**2)

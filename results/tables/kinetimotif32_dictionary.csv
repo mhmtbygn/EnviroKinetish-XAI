@@ -1,0 +1,33 @@
+motif,name,edges,nx_triad,canonical_code,physical,nodes,reciprocal_pairs,sccs,strongly_connected,simple_cycles,automorphisms,sources,sinks,spectral_radius,max_out_degree,max_in_degree,undirected_edges,walk_realizable,source,persistence,max_return_prob,amplification,frac_edges_harmful,self_share,realizable_condensation
+M01,Direct transfer,1,,2,"one-way transfer, e.g. surface water to sediment settling",2,0,2,False,0,1,1,1,0.0,1,1,1,True,0,10.89108910891089,0.0,1.0,0.5,0.9090909090909092,True
+M02,Reciprocal transfer,2,,6,"reversible exchange, e.g. sorption-desorption or water-sediment exchange",2,1,1,True,1,2,0,0,1.0,1,1,1,True,0,100.00000000000108,0.9802960494069208,50.75124378109438,0.5,0.9802960494069209,True
+M03,021D,2,021D,6,one compartment feeding two receptors (branching export),3,0,3,False,0,2,1,2,0.0,2,1,2,False,1,10.447761194029852,0.0,1.0,0.3333333333333333,0.0,False
+M04,021U,2,021U,36,two sources converging on one receptor,3,0,3,False,0,2,2,1,0.0,1,2,2,False,0,10.89108910891089,0.0,1.0,0.3333333333333333,0.0,False
+M05,021C,2,021C,12,serial transport chain of three media,3,0,3,False,0,1,1,1,0.0,1,1,2,True,0,11.773355553377119,0.0,1.0,0.5,0.832639467110741,True
+M06,111D,3,111D,74,reversible pair receiving an external feed (fed reservoir),3,1,2,False,1,1,1,0,1.0,1,2,2,True,0,99.99999999999991,0.9802960494069208,50.75124378109438,0.0,0.0,True
+M07,111U,3,111U,14,reversible pair leaking to a third medium (leaky reservoir),3,1,2,False,1,1,0,1,1.0,2,1,2,True,0,12.62984176293564,0.49258657209004486,1.970779535967382,0.5,0.3786215004535318,True
+M08,030T,3,030T,38,transport with a parallel bypass (feed-forward triangle),3,0,3,False,0,1,1,1,0.0,2,2,3,False,0,10.891089108910894,0.0,1.0,0.5,0.0,False
+M09,030C,3,030C,98,three-medium recirculation loop,3,0,1,True,1,3,0,0,1.0000000000000002,1,1,3,True,0,99.99999999999979,0.9705901479276444,34.0022111481469,0.0,0.9705901479276443,True
+M10,201,4,201,78,reversible serial chain (diffusive column),3,2,1,True,2,2,0,0,1.4142135623730951,2,2,2,True,0,100.00000000000169,0.9851731441800897,67.44518272425289,0.3333333333333333,0.9516513439539086,True
+M11,120D,4,120D,108,source feeding a reversible pair from one side,3,1,2,False,1,2,1,0,1.0,2,2,3,False,0,99.99999999999991,0.9802960494069208,50.75124378109438,0.0,0.0,False
+M12,120U,4,120U,46,reversible pair draining into a common sink,3,1,2,False,1,2,0,1,1.0,2,2,3,False,0,10.891089108910894,0.24751862577658978,1.328936548139864,0.3333333333333333,0.0,False
+M13,120C,4,120C,102,loop with one reversible link,3,1,1,True,2,1,0,0,1.3247179572447454,2,2,3,True,0,100.0000000000005,0.9802960494069209,50.751243781094665,0.3333333333333333,0.9518334476649052,True
+M14,210,5,210,110,near-complete exchange with one one-way link,3,2,1,True,3,1,0,0,1.6180339887498947,2,2,3,True,0,100.00000000000068,0.9851731441800898,67.44518272425331,0.3333333333333333,0.9306349130903284,True
+M15,300,6,300,238,fully mixed three-medium exchange,3,3,1,True,5,6,0,0,1.9999999999999996,2,2,3,True,0,100.00000000000442,0.9851731441800902,67.44518272425485,0.3333333333333333,0.9403759754927433,True
+M16,Long Chain,3,,328,four-medium serial chain (plug-flow-like transport),4,0,4,False,0,1,1,1,0.0,1,1,3,True,0,12.646886686512001,0.0,1.0,0.5,0.7674538184664739,True
+M17,Out-Star,3,,14,single source dispersing to three media,4,0,4,False,0,6,1,3,0.0,3,1,3,False,0,10.299003322259136,0.0,1.0,0.25,0.0,False
+M18,In-Star,3,,2184,three media converging on one receptor,4,0,4,False,0,6,3,1,0.0,1,3,3,False,1,10.89108910891089,0.0,1.0,0.25,0.0,False
+M19,Long Cycle,4,,4740,four-medium recirculation loop,4,0,1,True,1,4,0,0,1.0000000000000004,1,1,4,True,2,99.99999999999991,0.9609803444828162,25.628109391166007,0.3333333333333333,0.9609803444828163,True
+M20,Diamond,4,,904,split and re-merge of two parallel pathways,4,0,4,False,0,2,1,1,0.0,2,2,4,False,0,11.334417023791932,0.0,1.0,0.4166666666666667,0.0,False
+M21,Bi-Fan,4,,204,two sources each feeding two receptors,4,0,4,False,0,4,2,2,0.0,2,2,4,False,0,10.447761194029852,0.0,1.0,0.3333333333333333,0.0,False
+M22,Reversible Chain,6,,4698,four-cell diffusive column (tanks with back-exchange),4,3,1,True,3,2,0,0,1.6180339887498942,2,2,3,True,1,100.00000000000061,0.9803912145413165,50.99754913974874,0.5,0.9197284983824644,True
+M23,Double Reservoir,5,,4682,two reversible reservoirs linked by one-way transfer,4,2,2,False,2,1,0,0,1.0,2,2,3,True,1,99.99999999999994,0.9802960494069208,50.75124378109438,0.25,0.47345838007657126,True
+M24,Cycle Release,4,,330,recirculation loop with an export branch,4,0,2,False,1,1,0,1,1.0000000000000002,2,1,4,True,0,14.31843648282894,0.4877094773168761,1.9520173724130119,0.5,0.32427276235987534,True
+M25,Cycle Injection,4,,4418,recirculation loop with an external injection,4,0,2,False,1,1,1,0,1.0000000000000002,1,2,4,True,0,99.99999999999979,0.9705901479276444,34.0022111481469,0.0,0.0,True
+M26,Feed-Forward,4,,344,chain with a short-cut bypass,4,0,4,False,0,1,1,1,0.0,2,2,4,False,0,11.77335555337712,0.0,1.0,0.5,0.0,False
+M27,Feedback Hub,6,,4382,hub exchanging reversibly with three satellites,4,3,1,True,3,6,0,0,1.7320508075688774,3,3,3,True,0,100.00000000000358,0.9868096444195915,75.81296758104749,0.4166666666666667,0.9301153865002768,True
+M28,Parallel Feedback,5,,4546,two parallel pathways closed by a return flow,4,0,1,True,2,2,0,0,1.2599210498948732,2,2,5,True,1,100.00000000000028,0.9754189546337522,40.68175234618368,0.3333333333333333,0.9240186823200326,True
+M29,Sequential Trap,4,,4424,chain terminating in a reversible trap,4,1,3,False,1,1,1,0,1.0,1,2,3,True,0,99.99999999999991,0.9802960494069208,50.75124378109438,0.25,0.9609803444828161,True
+M30,Dual Source Merge,3,,280,two sources merging before export,4,0,4,False,0,2,2,1,0.0,1,2,3,False,0,11.773355553377119,0.0,1.0,0.4166666666666667,0.0,False
+M31,Source Split,3,,28,single pathway splitting into two,4,0,4,False,0,2,1,2,0.0,2,1,3,False,0,11.334417023791932,0.0,1.0,0.4166666666666667,0.0,False
+M32,Reversible Diamond,8,,13260,reversible four-cell ring (two-dimensional exchange),4,4,1,True,6,8,0,0,1.9999999999999993,2,2,4,True,0,100.00000000000284,0.9803441007793743,50.875311720700125,0.3333333333333333,0.9096062049168848,True

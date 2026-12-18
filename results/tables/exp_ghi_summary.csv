@@ -1,0 +1,14 @@
+,0
+nodes,18.0
+edges,37.0
+decomposition_seconds_5_metrics,0.05697274208068848
+max_decomp_rel_residual,3.888132167583357e-16
+memory_index,0.33469385652123007
+memory_time_d,1166.6666666666667
+hidden_share,0.6977721987702143
+risk_migration_edges,24.0
+counterfactual_sign_agreement,1.0
+pareto_sets,111.0
+sets_no_metric_worse,126.0
+eix_stability_spearman_median,0.9999999999999999
+features_defined,482.0

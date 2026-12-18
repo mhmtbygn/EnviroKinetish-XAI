@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/tables_quick/
+data/epa_tracer/*.DAT
+data/epa_tracer/*.dat
+data/darus/
